@@ -1,0 +1,10 @@
+text,label_text
+"I love this product, it's fantastic!",positive
+"Great customer service, I'm very happy with the purchase.",positive
+"The new update made the app even better.",positive
+"It's okay, nothing special.",neutral
+"The item works as expected, nothing more to say.",neutral
+"Delivery was slow, but the product itself is fine.",neutral
+"Terrible service and broken item.",negative
+"I'm disappointed, the quality is much worse than described.",negative
+"The app keeps crashing and support didn't help.",negative
